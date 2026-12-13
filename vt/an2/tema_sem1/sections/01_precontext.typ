@@ -11,9 +11,9 @@ Deși asumată canonic drept o operă unitară a cărei temă centrală este rev
 
 == 2. Redarea conținutului capitolelor 46–47
 
-În *Isaia* 46, Bel și Nebo, divinitățile supreme ale Babilonului, se dovedesc incapabile să-și salveze propriile statui din fața captivității. Chipurile lor sacre sunt încărcate pe animale, devenind simple poveri pentru vitele obosite. Imaginea este răsturnată în mod deliberat de profet: Dumnezeul lui Israel nu trebuie purtat de oameni, ci El Însuși Își poartă poporul din pântece și până la căruntețe. Chemarea la pocăință se întemeiază pe anamneza faptelor dumnezeiești și culminează cu vestirea apropierii mântuirii pentru Sion.
+În *Isaia* 46, Bel și Nebo, divinitățile supreme ale Babilonului, se dovedesc incapabile să-și salveze propriile statui din fața captivității. Chipurile lor sacre sunt încărcate pe animale, devenind simple poveri pentru vitele obosite. Imaginea este răsturnată în mod deliberat de profet: Dumnezeul lui Israel nu trebuie purtat de oameni, ci El Însuși Își poartă poporul din pântece și până la căruntețe. Chemarea la pocăință se întemeiază pe amintirea faptelor dumnezeiești și culminează cu vestirea apropierii mântuirii pentru Sion.
 
-În *Isaia* 47, „fiica Babilonului” este personificată sub chipul unei regine răsfățate, detronată brusc și aruncată în țărână. Ea decade de la lux și putere imperială la munca umilitoare a râșniței și la rușinea robiei. Cruzimea manifestată față de cei slabi și falsa ei siguranță sunt urmate de falimentul orgoliului: formula „Eu sunt și nu este alta” devine o ironie a pretenției de divine. În fața judecății implacabile, astrologii, descântătorii și toți experții caldei se dovedesc neputincioși, fiindu-le imposibil să împiedice pedeapsa care vine asupra cetății.
+În *Isaia* 47, „fiica Babilonului” este personificată sub chipul unei regine răsfățate, detronată brusc și aruncată în țărână. Ea decade de la lux și putere imperială la munca umilitoare a râșniței și la rușinea robiei. Cruzimea manifestată față de cei slabi și falsa ei siguranță sunt urmate de falimentul orgoliului: formula „Eu sunt și nu este alta” devine o ironie a pretenției de a fi divinitate. În fața judecății implacabile, astrologii, descântătorii și toți experții caldei se dovedesc neputincioși, fiindu-le imposibil să împiedice pedeapsa care vine asupra cetății.
 
 == 3. Împărțirea pe pericope a capitolelor 46–47
 
@@ -31,5 +31,5 @@ Deși asumată canonic drept o operă unitară a cărei temă centrală este rev
 #enum(
   [vv. 1–5: Judecata și detronarea „fiicei Babilonului”, redusă la rușinea robiei;],
   [vv. 6–9: Cruzimea asupritorilor față de poporul ales și prăbușirea iluziei de stăpânire imperială;],
-  [vv. 10–15: Falimentul absolut al magiei, al astrologiei și al sistemelor caldeene de divinație.],
+  [vv. 10–15: Falimentul absolut al magiei, al astrologiei și al sistemelor caldeene.],
 )
